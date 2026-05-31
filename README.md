@@ -7,9 +7,9 @@
 ---
 
 ## 🚀 About Me  
-- 🎓 2nd-year B.Tech student from Silicon University  
+- 🎓 3rd-year B.Tech student from Silicon University  
 - ☁ Python/AI&ML Internship Completed 
-- 🎯 Goal: Crack ML enginner role or internship after 2nd year  
+- 🎯 Goal: Crack ML enginner role or internship after 3rd year  
 - 💡 Always ideating high-impact projects for hackathons/startups  
 
 ---
